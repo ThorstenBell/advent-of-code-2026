@@ -1,0 +1,6 @@
+/.idea/
+resources/inputs/
+.cpcache/
+.nrepl-port.clj-kondo/.cache/
+/.clj-kondo/
+/.mcp.json
