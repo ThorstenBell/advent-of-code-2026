@@ -4,3 +4,4 @@ resources/inputs/
 .nrepl-port.clj-kondo/.cache/
 /.clj-kondo/
 /.mcp.json
+.nrepl-port
